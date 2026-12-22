@@ -54,7 +54,7 @@ jobs:
           distribution: temurin
           java-version: 25
       # No Gradle cache: a cache entry written by another run must not end up in a released jar.
-      - uses: gradle/actions/setup-gradle@v6.4.1
+      - uses: gradle/actions/setup-gradle@v6.5.0
         with:
           cache-disabled: true
       # A tag that does not match build.gradle.kts would publish a jar with a wrong version.
