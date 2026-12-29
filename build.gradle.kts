@@ -3,7 +3,7 @@ plugins {
     // Coverage of the unit tests: build/reports/jacoco/test/html. Report only, no threshold yet.
     jacoco
     // ./gradlew runServer: downloads the Paper set in minecraftVersion below and starts it with the plugin.
-    id("xyz.jpenilla.run-paper") version "3.1.0"
+    id("xyz.jpenilla.run-paper") version "3.2.0"
 }
 
 group = "fr.blockhunt"
@@ -19,7 +19,7 @@ dependencies {
     compileOnly("io.papermc.paper:paper-api:26.3.build.227-stable")
 
     testImplementation("io.papermc.paper:paper-api:26.3.build.227-stable")
-    testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v26.3:4.120.0")
+    testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v26.3:4.134.1")
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:6.1.3")
 }
